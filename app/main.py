@@ -2,13 +2,13 @@ from fastapi import FastAPI
 
 from app.database import Base, engine
 
-from app.models.student import Student
-from app.models.book import Book
-from app.models.borrowing import Borrowing
+from app.models.student_model import Student
+from app.models.book_model import Book
+from app.models.borrowing_model import Borrowing
 
-from app.routers.students import router as student_router
-from app.routers.books import router as book_router
-from app.routers.borrowings import router as borrowing_router
+from app.routers.student_router import router as student_router
+from app.routers.book_router import router as book_router
+from app.routers.borrowing_router import router as borrowing_router
 
 Base.metadata.create_all(bind=engine)
 

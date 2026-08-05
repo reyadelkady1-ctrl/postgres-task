@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
 
-from app.models.student import Student
+from app.models.student_model import Student
 from app.schemas.student_schema import StudentCreate
 
 

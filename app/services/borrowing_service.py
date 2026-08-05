@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
 
-from app.models.borrowing import Borrowing
+from app.models.borrowing_model import Borrowing
 from app.schemas.borrowing_schema import BorrowingCreate
 
 

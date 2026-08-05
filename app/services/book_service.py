@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
 
-from app.models.book import Book
+from app.models.book_model import Book
 from app.schemas.book_schema import BookCreate
 
 
